@@ -1,0 +1,45 @@
+#primo_libro    {                                    
+    position: absolute;                                  
+    background-color: red;                                   
+    height: 100px;                                   
+    width: 100px;                                    
+}                                    
+#secondo_libro  {                                    
+    top: 100px;                                  
+    position: absolute;                                  
+    background-color: red;                                   
+    height: 100px;                                   
+    width: 100px;                                    
+}                                    
+#terzo_libro    {                                    
+    top: 200px;                                  
+    position: absolute;                                  
+    background-color: red;                                   
+    height: 100px;                                   
+    width: 100px;                                    
+}                                    
+#quarto_libro   {                                    
+    top: 300px;                                  
+    position: absolute;                                  
+    background-color: red;                                   
+    height: 100px;                                   
+    width: 100px;                                    
+}                                    
+#quinto_libro   {                                    
+    top: 400px;                                  
+    position: absolute;                                  
+    background-color: red;                                   
+    height: 100px;                                   
+    width: 100px;                                    
+}                                    
+iframe{
+    position: absolute;
+    bottom: 300px;
+    left: 230px;
+    height: 800px;
+    width: 600px;
+}
+
+body{
+    background-color: black;
+}
